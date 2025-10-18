@@ -50,7 +50,7 @@ function DeleteServerModal() {
           <DialogDescription className="text-center text-zinc-500">
             Are you sure you want to delete the server{" "}
             <span className="font-semibold text-indigo-500">
-              {server?.name} ?
+              "{server?.name}" ?
             </span>
           </DialogDescription>
         </DialogHeader>
@@ -59,7 +59,7 @@ function DeleteServerModal() {
             <Button
               disabled={isLoading}
               className="capitalize"
-              variant="primary"
+              variant="destructive"
               onClick={() => handleLeave()}
             >
               confirm
